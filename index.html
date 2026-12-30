@@ -98,6 +98,31 @@ body.wtune-open .bar{right:var(--drawer-w)}
 .pedal .lvl-wrap{margin-top:10px;height:6px;background:rgba(26,31,40,0.85);border-radius:999px;overflow:hidden}
 .pedal .lvl{height:100%;width:0%;background:var(--t-green);transition:width 70ms linear}
 .pedal .status{margin-top:8px;font-size:12px;color:var(--t-muted);min-height:16px;word-break:break-word}
+
+/* Input Gain Slider */
+.pedal .gain-row{
+  margin-top:12px;background:rgba(18,21,27,0.72);border:1px solid rgba(255,255,255,0.14);
+  border-radius:12px;padding:10px 12px
+}
+.pedal .gain-head{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--t-muted);margin-bottom:6px;font-variant-numeric:tabular-nums
+}
+.pedal .gain-head strong{color:var(--t-text);font-weight:700}
+input[type="range"]#gainSlider{
+  -webkit-appearance:none;appearance:none;width:100%;height:6px;
+  background:rgba(37,44,56,0.95);border-radius:999px;outline:none;margin:4px 0 2px
+}
+input[type="range"]#gainSlider::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:22px;height:22px;
+  border-radius:50%;background:var(--t-green);border:2px solid #0c0e12;
+  box-shadow:0 0 10px rgba(34,229,132,.45);cursor:pointer
+}
+input[type="range"]#gainSlider::-moz-range-thumb{
+  width:22px;height:22px;border-radius:50%;background:var(--t-green);
+  border:2px solid #0c0e12;box-shadow:0 0 10px rgba(34,229,132,.45);cursor:pointer
+}
+
 .pedal .controls{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .pedal .footswitch{
   margin-top:14px;width:100%;padding:16px;height:auto;border-radius:16px;
@@ -177,6 +202,14 @@ body.wtune-open .bar{right:var(--drawer-w)}
       <div class="lvl-wrap"><div class="lvl" id="t-lvl"></div></div>
       <div class="status" id="t-status">Tap footswitch to enable mic</div>
     </section>
+
+    <div class="gain-row">
+      <div class="gain-head">
+        <label for="gainSlider">INPUT VOLUME / MIC BOOST</label>
+        <strong id="gainVal">2.0×</strong>
+      </div>
+      <input id="gainSlider" type="range" min="0.5" max="10" step="0.1" value="2.0" />
+    </div>
 
     <div class="controls">
       <button class="pill" id="flatBtn" type="button">Pitch Shift: 0♭</button>
@@ -576,7 +609,7 @@ document.addEventListener("keydown", function (e) {
   else if (k === "ArrowDown") { e.preventDefault(); spd(-5); }
 });
 
-/* WTune Chromatic Pedal Tuner */
+/* WTune Chromatic Pedal Tuner (v2 with Input Gain / Mic Boost) */
 (function () {
   const NOTES = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
   const barsEl = document.getElementById("t-bars");
@@ -598,13 +631,33 @@ document.addEventListener("keydown", function (e) {
   const flatBtn = document.getElementById("flatBtn");
   const toneBtn = document.getElementById("toneBtn");
   const a4Sel = document.getElementById("a4");
+  const gainSlider = document.getElementById("gainSlider");
+  const gainVal = document.getElementById("gainVal");
   const canvas = document.getElementById("pitchGraph");
   const gctx = canvas.getContext("2d");
 
-  let ctx = null, stream = null, srcNode = null, analyser = null, keepAlive = null;
+  let ctx = null, stream = null, srcNode = null, gainNode = null, analyser = null, keepAlive = null;
   let rafId = null, running = false;
   let flatSemitones = 0;
   let refOsc = null, refGain = null;
+
+  try {
+    const savedGain = localStorage.getItem("tuner_input_gain");
+    if (savedGain) {
+      const parsed = Math.max(0.5, Math.min(10, parseFloat(savedGain)));
+      if (!Number.isNaN(parsed)) gainSlider.value = parsed.toFixed(1);
+    }
+  } catch (_) {}
+  gainVal.textContent = `${parseFloat(gainSlider.value).toFixed(1)}×`;
+
+  gainSlider.addEventListener("input", () => {
+    const val = parseFloat(gainSlider.value);
+    gainVal.textContent = `${val.toFixed(1)}×`;
+    if (gainNode && ctx) {
+      gainNode.gain.setTargetAtTime(val, ctx.currentTime, 0.02);
+    }
+    try { localStorage.setItem("tuner_input_gain", val.toFixed(1)); } catch (_) {}
+  });
 
   const pitchWindow = [];
   let smoothedCents = null, smoothedFreq = null;
@@ -775,6 +828,7 @@ document.addEventListener("keydown", function (e) {
       const shiftedFreq = rawFreq * Math.pow(2, flatSemitones / 12);
       const midi = 69 + 12 * Math.log2(shiftedFreq / a4);
       const nearest = Math.round(midi);
+      const noteName = NOTES[((nearest % 12) + 12) % 12];
 
       pitchWindow.push(midi);
       if (pitchWindow.length > 5) pitchWindow.shift();
@@ -852,12 +906,17 @@ document.addEventListener("keydown", function (e) {
 
       stream = await openMicStream();
       srcNode = ctx.createMediaStreamSource(stream);
+      gainNode = ctx.createGain();
+      gainNode.gain.value = parseFloat(gainSlider.value);
+
       analyser = ctx.createAnalyser();
       analyser.fftSize = 4096;
 
       keepAlive = ctx.createGain();
       keepAlive.gain.value = 0.0001;
-      srcNode.connect(analyser);
+
+      srcNode.connect(gainNode);
+      gainNode.connect(analyser);
       analyser.connect(keepAlive);
       keepAlive.connect(ctx.destination);
 
@@ -886,6 +945,7 @@ document.addEventListener("keydown", function (e) {
     running = false;
     if (rafId) cancelAnimationFrame(rafId);
     if (srcNode) { srcNode.disconnect(); srcNode = null; }
+    if (gainNode) { gainNode.disconnect(); gainNode = null; }
     if (analyser) { analyser.disconnect(); analyser = null; }
     if (keepAlive) { keepAlive.disconnect(); keepAlive = null; }
     if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
@@ -1003,4 +1063,4 @@ async function loadFromSongsTxt() {
 loadFromSongsTxt();
 </script>
 </body>
-</html> 
+</html>
