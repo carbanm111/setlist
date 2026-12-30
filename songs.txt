@@ -60,15 +60,15 @@ The bad touch        33
 (same time)        33
 Amarillo by Morning	34
 (Same time)	 34
-
-
+The Only Difference Between Martyrdom And Suicide Is Press Coverage	35
+(Same time)	35
 
 
 ________________
 
 
 GodLovesUgly
-(E, 4/4, bluesy hip hop, slowish, don’t let me speed, come in after 1 measure)
+Cue:(E, 4/4, bluesy hip hop, slowish, don’t let me speed, come in after 1 measure)
 I wear my scars like the rings on a pimp
 I live life like the captain of a sinking ship
 The one thing that I can guarantee
@@ -143,7 +143,7 @@ Lucy
 YOU KNOW THIS.
 ________________
 Another innocent girl
-(Punkish scramble, come in same time)
+Cue:(Punkish scramble, come in same time)
 Intro: A-E/G#-D-- x2
  
  
@@ -294,10 +294,11 @@ I'm wrong but everyone
 gets bored once in a while
 ________________
 Linoleum (Nofx)
-(4/4, punk, faster)
+Cue:(4/4, punk, faster)
 YOU KNOW THIS.
 ________________
 HURT (J Cash)
+Cue:slowish, come in at verse
 [Verse 1]
 Am   C       D     Am       C      D       Am
    I hurt myself today   to see if I still feel
@@ -354,10 +355,10 @@ I would keep myself  I would find a way
                  (single strum)
 ________________
 Ice ice baby?
-(on ‘stop’)
+Cue:(on ‘stop’)
 ________________
 Heavy foot(Mon Rovia)
-(4/4, folk, ambient(same time)
+Cue:(4/4, folk, ambient(same time)
 
 
 B                F#           E
@@ -442,7 +443,7 @@ No they're never gonna keep us all down
 No they're never gonna keep us all down
 ________________
 Sleep when I’m dead 
-(4/4, punkish/folkish)
+Cue:(4/4, punkish/folkish)
 
 F
 I've got a feeling that I'm gonna be depressed
@@ -510,7 +511,7 @@ N.C. (Drums)
 
 ________________
 For what its worth 
-(same time)
+Cue:(same time)
 E                           A
 There's somethin' happenin' here.
         E                A
@@ -598,6 +599,7 @@ Everybody look what's goin'.
 ________________
 
 Help your friends get sober
+Cue: folk/punk, slowish
 CAPO 1
 [Verse 1]
 C
@@ -687,7 +689,7 @@ Am
  
 Fuck
 Space oddity 
-(after first two chord swells)
+Cue:(after first two chord swells)
 | Fmaj7 | Em   | Fmaj7 | Em   |
 | Fmaj7 | Em   | Fmaj7 | Em   |
  [Pre-Verse]
@@ -767,7 +769,7 @@ Planet Earth is blue and there's nothing I can do
 
 ________________
 On the radio
-(after ‘bum ba dum ba dum)
+Cue:(after ‘bum ba dum ba dum)
 
 
 [Intro]
@@ -908,7 +910,7 @@ C G Am F
 
 ________________
 Emma
-(same time)
+Cue: punkish(same time)
 Into: E--A-
 Verse 1:
 E
@@ -1032,7 +1034,7 @@ dreams underground
 
 ________________
 Have you ever seen the rain
-(you pick) 
+Cue:(you pick) 
 
 
 Am    F/C    C    G    C
@@ -1111,7 +1113,7 @@ F        G                C     G    C
 Coming down on a sunny day
 ________________
 Operator
-(light drums, brushes? You pick when)
+Cue:(light drums, brushes? You pick when)
 
 
 [Intro]
@@ -1208,7 +1210,7 @@ G Bm Am C Bm Am D7/F#
 [Outro]
 G Bm Am C Bm Am D7/F# 
 Life’s been good
-(same time)
+Cue:(same time)
 
 
 F C F  F C F
@@ -1287,7 +1289,7 @@ Life's been good to me so far...
 
 ________________
 No children
-(after first verse)
+Cue:(after first verse)
 Capo on 1st fret
  
 [Intro]
@@ -1383,7 +1385,7 @@ F
 
 ________________
 Irrationality of rationality 
-(same time, punkish, slowish)
+Cue:(same time, punkish, slowish)
 
 
 [Intro]
@@ -1451,9 +1453,9 @@ The paper read she suffered from dementia.
  
 [Outro]
 G F G   Am Am
-
+________________
 Ohio 
-(after first guitar thing)
+Cue:(after first guitar thing)
 
 
 [Chords]
@@ -1533,8 +1535,10 @@ Dm             F  C
   Four dead in Ohio
 Dm             F  C
   Four dead in Ohio
+
+________________
 Is this thing cursed
-(same time)
+Cue: (same time)
 
 
 [Intro]
@@ -1645,8 +1649,9 @@ And it's all I have to drink
 [Outro]
               E
 Is this thing cursed?
+________________
 I’ll follow you into the dark 
-(same time)
+Cue:(same time)
 [Intro]
 Am  C  F  C  G/B
 Am  C  G
@@ -1738,9 +1743,9 @@ Then I'll follow you into the d
 
 
 
-
-Bad moon
-(after first two chord double stops with vocals)
+________________
+Bad Moon Rising
+Cue:(after first two chord double stops with vocals)
 
 | D   | A G | D   | D   |
  
@@ -1814,7 +1819,7 @@ There's a bad moon on the rise
 
 ________________
 Wrapped up in you
-(same time)
+Cue:(same time)
 
 
 [Verse 1]
@@ -1898,9 +1903,10 @@ I'm so wrapped up in you
 Yeah
 Wrapped up in you
 Every now and then when the world that we're livin' in's crazy
-Wrapped up in y
+Wrapped up in you
+________________
 The metro
-(after first bass run)
+Cue:(after first bass run)
 
 
 [Verse 1]
@@ -2040,7 +2046,7 @@ If you want to be a hero well just follow me
 If you want to be a hero well just follow me
 ________________
 Old Man
-(you pick)
+Cue:(you pick)
 
 
 FM7       D Dsus4 D
@@ -2148,7 +2154,7 @@ FM7                                         D
  
 D F C G
 
-
+________________
 Moving out?
 
 
@@ -2231,7 +2237,7 @@ Bm  Em  A A/C# D  (x2)
 
 ________________
 Fall back down?
-(second word(worry), together)
+Cue: (second word(worry), together)
 
 
 With the Bass line (x2)
@@ -2397,10 +2403,10 @@ You're gonna be my friend
 
 ________________
 We will all go together 
-(unsure)
+Cue:(unsure)
 ________________
 Flicker
-(feel it)
+Cue:(feel it)
 One little flicker of light
 Can erase the dark
 One little flicker of light
@@ -2890,7 +2896,7 @@ ________________
 
 
 The bad touch
-(same time)
+Cue: hip hop(same time)
 [Intro]
  
 (Drums)
@@ -2990,9 +2996,8 @@ So lets do it like they do on the discovery channel (Get horny now!)
 | Am | C | G | F |
 | Am | C | G | F |
 (fade)
+
 ________________
-
-
 Amarillo by morning
 
 [Intro]
@@ -3053,3 +3058,981 @@ E             B           A       B       E
 (E) G#m  A  B
  E  G#m  A  B
  E  G#m  A  B  E
+
+________________
+The Only Difference Between Martyrdom And Suicide Is Press Coverage
+Cue: Pop song
+[Verse]
+ 
+F#m                     Bm
+   Sit tight, I'm gonna need you to keep time
+       E                      F#m
+Come on just snap, snap, snap your fingers for me
+F#m                     Bm
+   Good, good now we're making some progress
+       E                   F#m
+Come on just tap, tap, tap your toes to the beat
+F#m         Bm   E                   F#m
+   And I believe this may call for a proper introduction, and well
+F#m           Bm  E                     F#m                  F#m (Bass plays...)
+   Don't you see, I'm the narrator, and this is just the prologue?
+ 
+ 
+[Chorus]
+ 
+E                        F#m
+Swear to shake it up, if you swear to listen
+          D                  A               E
+Oh, we're still so young but desperate for attention
+ D         E      F#m
+I aim to be, your eyes, trophy boys, trophy wives
+E                        F#m
+Swear to shake it up, if you swear to listen
+          D               A               E
+Oh, we're still so young, desperate for attention
+ D         E      F#m
+I aim to be, your eyes, trophy boys, trophy wives
+ 
+ 
+[Verse]
+ 
+    F#m             Bm
+Applause, applause, no wait wait
+     E                          F#m
+Dear studio audience, I've an announcement to make:
+   F#m                               Bm
+It seems the artists these days are not who you think
+         E                        F#m
+So we'll pick back up on that on another page
+F#m         Bm   E                   F#m
+   And I believe this may call for a proper introduction, and well
+F#m           Bm  E                    F#m                  C#sus4 C#
+   Don't you see, I'm the narrator and this is just the prolo  -   ogue
+ 
+ 
+[Chorus]
+ 
+E                        F#m
+Swear to shake it up, if you swear to listen
+          D               A               E
+Oh, we're still so young, desperate for attention
+ D         E      F#m
+I aim to be, your eyes, trophy boys, trophy wives
+E                        F#m
+Swear to shake it up, if you swear to listen
+          D               A               E
+Oh, we're still so young, desperate for attention
+ D         E      F#m
+I aim to be, your eyes, trophy boys, trophy wives
+ 
+ 
+[Bridge]
+ 
+F#m                  (D)         (E)
+Swear to shake it up, you swear to listen
+F#m                  (A)         (E)
+Swear to shake it up, you swear to listen
+F#m                  (D)         (E)
+Swear to shake it up, you swear to listen
+F#m                   E
+Swear to shake it up, swear to shake it up
+ 
+ 
+[Chorus]
+ 
+E                        F#m
+Swear to shake it up, if you swear to listen
+          D               A               E
+Oh, we're still so young, desperate for attention
+ D         E       F#m
+I aim to be, your eyes, trophy boys, trophy wives
+E                         F#m
+Swear to shake it up, if you swear to listen
+          D               A               E
+Oh, we're still so young, desperate for attention
+ D        E  E (let ring)
+I aim to be, your eyes 
+ 
+ 
+[Outro]
+ 
+F#m
+Badadada
+ 
+Badadada ah ah ah
+ 
+Badadada
+ 
+              D
+Badadada dadadada
+________________
+Eleanor Rigby
+
+[Intro]
+ 
+C                          Em
+Ah, look at all the lonely people
+C                          Em
+Ah, look at all the lonely people
+ 
+ 
+[Verse 1]
+ 
+Em                                                                C
+Eleanor Rigby picks up the rice in the church where a wedding has been
+C          Em
+Lives in a dream
+Em                                                                   C
+Waits at the window, wearing the face that she keeps in a jar by the door
+          Em
+Who is it for?
+ 
+ 
+[Chorus]
+ 
+Em7            Em6
+All the lonely people
+       C                Em
+Where do they all come from?
+Em7            Em6
+All the lonely people
+       C             Em
+Where do they all belong?
+ 
+ 
+[Verse 2]
+ 
+Em                                                             C
+Father McKenzie writing the words of a sermon that no one will hear
+C            Em
+No one comes near.
+Em                                                                      C
+Look at him working. darning his socks in the night when there's nobody there
+C            Em
+What does he care?
+ 
+ 
+[Chorus]
+ 
+Em7            Em6
+All the lonely people
+       C                Em
+Where do they all come from?
+Em7            Em6
+All the lonely people
+       C             Em
+Where do they all belong?
+ 
+C                          Em
+Ah, look at all the lonely people
+C                         Em
+Ah, look at all the lonely people
+ 
+ 
+[Verse 3]
+ 
+Em                                                             C
+Eleanor Rigby died in the church and was buried along with her name
+C      Em
+Nobody came
+Em                                                                  C
+Father McKenzie wiping the dirt from his hands as he walks from the grave
+C          Em
+No one was saved
+ 
+ 
+[Chorus]
+ 
+Em7            Em6
+All the lonely people
+       C                Em
+Where do they all come from?
+Em7            Em6
+All the lonely people
+       C             Em
+Where do they all belong?
+
+________________
+Swing Life Away
+[Intro]
+               Cadd9
+eb|--------------X---|
+Bb|--0-----------3---|
+Gb|----0---2-0---0---| x3, then Dsus2
+Db|------0-----4-X---|
+Ab|--------------3---|
+Eb|--------------X---|
+ 
+[Verse 1]
+              Em          G          Cadd9
+Am I loud and clear or am I breaking up?
+                Em          G      Cadd9
+Am I still your charm or am I just bad luck?
+    Em         G              Cadd9           Dsus2
+Are we getting closer, or are we just getting more lost?
+              Em          G             Cadd9
+I'll show you mine if you show me yours first
+              Em         G        Cadd9
+Let's compare scars I'll tell you whose is worse
+      Em            G           Cadd9               Dsus2
+Let's unwrite these pages and replace them with our own words
+ 
+[Chorus]
+   Em            G           Cadd9       Dsus2
+We live on front porches and swing life away
+   Em          G            Cadd9   Dsus2
+We get by just fine here on minimum wage
+   Em        G          Cadd9          Dsus2
+If love is a labor I'll slave 'til the end
+  Em                G             Cadd9       Dsus2
+I won't cross these streets until you hold my hand
+ 
+[Verse 2]
+                  Em               G           Cadd9
+I've been here so long; think that its time to move
+                Em            G    Cadd9
+The winter's so cold summer's over too soon
+   Em             G        Cadd9                  Dsus2
+so let's pack our bags and settle down where palm trees grow
+              Em                 G        Cadd9
+I've got some friends, some that I hardly know
+                   Em               G             Cadd9
+But we've had some times I wouldn't trade for the world
+               Em             G            Cadd9          Dsus2
+We chase these days down with talks of the places that we will go
+ 
+[Chorus]
+   Em            G           Cadd9       Dsus2
+We live on front porches and swing life away
+   Em          G            Cadd9   Dsus2
+We get by just fine here on minimum wage
+   Em        G          Cadd9          Dsus2
+If love is a labor I'll slave 'til the end
+  Em                G             Cadd9       Dsus2
+I won't cross these streets until you hold my hand
+Em    G    Cadd9
+Swing life away
+Em    G    Cadd9
+Swing life away
+Em    G    Cadd9 Dsus2
+Swing life away
+Em    G    Cadd9
+Swing life away
+ 
+[Outro]
+ 
+eb|--------|
+Bb|--0-----|
+Gb|----0---| then G
+Db|------2-|
+Ab|--------|
+Eb|--------|
+
+________________
+Theres A Good Reason These Tables Are Numbered Honey You Just Havent Thought Of It Yet
+[Verse 1]
+Em
+Please leave all overcoats, canes, and top hats with the doorman
+    C
+And from that moment, you'll be out of place and underdressed
+    Am                                B
+I'm wrecking this evening already and loving every minute of it
+C                             B7
+Ruining this banquet for the mildly inspiring and
+ 
+Em                                     D
+Please leave all overcoats, canes, and top hats with the doorman
+     G                                 C
+And from that moment, you'll be out of place and under dressed
+    Am                                B
+I'm wrecking this evening already and loving every minute of it
+C                             D               B7
+Ruining this banquet for the mildly inspiring and
+ 
+ 
+[Pre-chorus 1]
+            Em
+When you're in black slacks with accentuating off-white
+ 
+xx5557 xx5555 xx5557 xx5555
+pinstripes      whoa-oh
+ 
+C          B      B  Am   G  Em
+Everything goes according to plan
+ 
+ 
+[Chorus]
+C                   B7
+I'm the new cancer, never looked better
+    Em         D
+And you can't stand it
+                   G
+I know because you say so under your breath
+                B7
+You're reading lips, "When did he get all confident?"
+C           B7          Em         D
+Haven't you heard that I'm the new cancer?
+G
+Never looked better
+    B7
+And you can't stand it
+ 
+B B    C C    B B    C  C  C C B Am G
+ 
+ 
+[Verse 2]
+Em
+Next is a trip to the ladies room in vain
+C
+I bet you just can't keep up with these fashionistas
+Am                                B
+Tonight, tonight, you are, you are a whispering campaign
+C                                  B7
+I bet to them, your name is "Cheap", I bet to them you look like shhh
+Em                  D
+Talk to the mirror, choke back tears
+         G                       C          C B Am
+And keep telling yourself that, "I'm a diva."
+ 
+ 
+[Pre-chorus 2]
+Am                         B                    C
+Oh, and the smokes in that cigarette box on the table
+             D      B     C     B    C  C  C Am B
+They just so happen to be laced with nitroglycerin
+ 
+ 
+[Chorus]
+C                   B7
+I'm the new cancer, never looked better
+    Em         D
+And you can't stand it
+                   G
+I know because you say so under your breath
+                B7
+You're reading lips, "When did he get all confident?"
+C           B7          Em         D
+Haven't you heard that I'm the new cancer?
+G
+Never looked better
+    B7                B B
+And you can't stand it
+ 
+ 
+[Instrumental]
+Em  D  G  C   Am  B  Em
+ 
+Em  D  G  C   Am  B  Em
+ 
+ 
+[Bridge]
+Em          D          G           C
+Haven't you heard that I'm the new cancer?
+    Am            B          Em
+I've never looked better and you can't stand it
+Em          D          G           C
+Haven't you heard that I'm the new cancer?
+    Am            B          Em
+I've never looked better and you can't stand it
+ 
+ 
+[Outro]
+      Em
+And I know, and I know
+        D                         G                          C
+It just doesn't feel like a night out with no one sizing you up
+          Am             B
+I've never been so surreptitious
+                          Em
+So of course you'll be distracted when I spike the punch
+      Em
+And I know, and I know
+        D                         G                          C
+It just doesn't feel like a night out with no one sizing you up
+          Am             B
+I've never been so surreptitious
+                          Em
+So of course you'll be distracted when I spike the punch
+ 
+      Em
+And I know, and I know
+        D                         G                          C
+It just doesn't feel like a night out with no one sizing you up
+          Am             B
+I've never been so surreptitious
+                          Em                    D  Em
+So of course you'll be distracted when I spike the punch
+________________
+I Write Sins Not Tragedies
+E|-------------------------------------------------------------------------|
+B|-------------------------------------------------------------------------|
+G|-------5---4--------5---4-------5--4-------5--4--------------------------|
+D|-----2---2-------2----2-------2---2------2---2---------------------------|
+A|---0-----------0------------0----------0---------------------------------|
+D|-------------------------------------------------------------------------|
+ 
+E|-------------------------------------------------------------------------|
+B|-------3------------3------------1---1-------1---1-----------------------|
+G|-----5---5-4------5---5-4------4---4-------4---4-------------------------|
+D|---4------------4------------3-----------3-------------------------------|
+A|-------------------------------------------------------------------------|
+D|-------------------------------------------------------------------------|
+ 
+ 
+[Verse 1]
+ 
+Am
+Oh, well imagine, as I'm pacing the pews in a church corridor, and I
+Dm                                              F
+can't help but to hear, no I can't help but to hear an exchanging of words:
+Am
+"What a beautiful wedding! What a beautiful wedding!" says a bridesmaid to a waiter. (yes)
+Dm                                        F                  (shh)
+"but what a shame, what a shame, the poor groom's bride is a whore."
+ 
+ 
+[Chorus]
+ 
+Am                    F                   Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                   Dm                              G
+No, it's much better to face these kinds of things with a sense of poise and rationality.
+Am                     F                    Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                   Dm
+No, it's much better to face these kinds of things with a sense of...
+ 
+ 
+[Verse 2]
+ 
+Am
+Oh, well in fact, well I'll look at it this way, I mean technically our marriage is saved
+Dm                               F
+Well this calls for, a toast so, pour the champagne
+Am
+Oh! Well in fact, well I'll look at it this way, I mean technically our marriage is saved
+Dm                            F
+Well this calls for a toast, so pour the champagne, pour the champagne
+ 
+ 
+[Interlude]
+ 
+F Dm F G
+ 
+ 
+[Chorus]
+ 
+Am                     F                    Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                   Dm                              G
+No, it's much better to face these kinds of things with a sense of poise and rationality.
+Am                     F                    Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                   Dm                             G
+No, it's much better to face these kinds of things with a sense of poise and rationality...
+ 
+ 
+[Bridge]
+ 
+Am   F   F
+Again...
+ 
+ 
+[Chorus]
+ 
+Am                     F                    Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                   Dm                              G
+No, it's much better to face these kinds of things with a sense of poise and rationality.
+Am                     F                    Dm                G
+I chime in with a "Haven't you people ever heard of closing a goddamn door?!"
+Am             F                    Dm                             G
+No, it's much better to face these kinds of things with a sense of poise and rationality.
+ 
+ 
+[Optional Outro]
+ 
+Am             F                   Dm                               Am
+No, it's much better to face these kinds of things with a sense of
+________________
+Ashtray
+Half Step Down
+ 
+Intro: muted strings into G
+ 
+G
+Someone asked me if I found God?
+C
+Yes, I think we met a couple times
+G
+But I'm not sure if it was him
+D
+'Cause I can't look him in the eye
+G
+And all I heard were warnings
+C
+From my conscience in the guilty night
+G                      D              G
+That said I'll see you on the day you die
+             C              G
+I'll see you on the day you die
+             D              G
+I'll see you on the day you die
+ 
+ 
+G
+Yes, I've never been to heaven
+C
+But they say my head is in the clouds
+G
+So I'll just sit here by myself
+D
+And hope I stand out in the crowd
+G
+I tried to make my father proud
+C
+But found out that I don't know how
+G                 D             G
+Tomorrow there is only here and now
+              C             G
+Yes, there's only here and now
+              D             G
+Yes, there's only here and now
+ 
+ 
+C                              G
+And I hate to say it, but I've heard it all before
+D
+There's a war outside my window
+    G
+Revolution at my door
+           C                D
+Keep your corporate counter culture
+         Bm          Em
+That I'm trying to ignore
+           C               D          G
+Because I don't believe in nothing anymore
+ 
+ 
+G
+All these teachers preaching right from wrong
+C
+Can't help the weak against the strong
+G
+Or save you from an end that comes
+D
+For you and I and everyone
+G
+So I'll just write another song
+C
+For all the world to sing along
+G                     D                G
+'Cause after all some day we'll all be gone
+      C                     G
+Yes, some day we'll all be gone
+         D                  G
+Yes, some day we'll all be gone
+ 
+ 
+G
+Now I've washed my hands of everything
+C
+The fairy tales and fantasy
+G
+Apparently reality
+D
+Has finally got the best of me
+G
+And all those drugs I did in vain
+C
+They eased the pain, and numbed my brain
+G                  D                 G
+But life is just a high you can't sustain
+        C                   G
+Life's a high you can't sustain
+         D                  G
+Life's a high you can't sustain
+ 
+ 
+C                                 G
+Yes, I hate to say it, but I've heard it all before
+D                                     G
+There's a devil in the details and salvation with the Lord
+C                         D
+No, I'm not one for compliance
+       Bm               Em
+And defiance makes me bored
+           C                D         G
+I guess I don't believe in nothing anymore
+ 
+ 
+             G (single strum)
+Yeah, I've seen the writing on the wall
+     C
+The darkness in the crystal ball
+  G
+A house of cards about to fall
+  D
+A peace of mind I can't recall
+    G
+But man the worst thing that I saw
+    C
+Was clearly the reflection of
+  G              D                  G
+A boy who said I think I've seen it all
+         C                 G
+Yes, I think I've seen it all
+         D                G
+Yes, I think I've seen it all
+ 
+ 
+        C                        G
+And I hate to say it, but I've heard it all before
+        D
+After all these years those chandeliers
+        G
+Have crashed upon the floor
+           C                D
+And there ain't no way of knowing
+         Bm             Em
+What the future has in store
+      C               D
+So I don't believe in nothing
+       C               D
+No, I don't believe in nothing
+       C                D        G
+No, I don't believe in nothing anymore
+________________
+Muddy Knees
+Capo 3
+[Intro]
+C G Am F C G C x2
+ 
+[Bridge]
+C G Am F C G F C G Am F C G C
+ 
+[Chorus]
+C
+Come on just take my hand
+G
+baby lets go
+Am
+we’ll run away with nothin’
+F
+but our love to show
+      C
+we’ll dance in the street
+     G
+with mud on our knees
+                    Am
+and show the world we’re
+                           G
+everything they wish to be
+                   F               C
+but nothing that they want to see
+ 
+[Bridge]
+C G Am F C G F C G Am F C G C
+ 
+[Verse]
+C
+Remember those days
+we lost track of miles
+G
+punk rock love and dysfunctional smiles
+Am
+livin’ in the clouds
+F
+screamin’ our lungs out
+C
+we laughed when noone listened
+G
+cause we knew it’d all work out
+Am
+we were the only two that were conscience
+F
+in that stupid fucking town
+C
+traveling to different cities
+G
+deciding anywhere is home
+Am
+as long as you were by my side
+F
+I never felt alone
+C
+cigarettes to wind
+40’s in our hands
+G
+this love we share is real and noone could ever understand
+Am
+these feelings we were born to feel
+G                  F               C
+you know I’ll follow you anywhere
+ 
+[Chorus]
+C
+Come on just take my hand
+G
+baby lets go
+Am
+we’ll run away with nothin’
+F
+but our love to show
+      C
+we’ll dance in the street
+     G
+with mud on our knees
+                    Am
+and show the world we’re
+                            G
+everything they wish to be
+                   F                C
+but nothing that they want to see
+ 
+[Bridge]
+C G Am F C G F C G Am F C G C
+ 
+[Verse]
+C
+Droppin’ out of high school
+G
+sneakin’ out of windows
+Am
+playin’ music to cops
+F
+that wanted to shut us down
+C
+the moment I looked into your eyes
+G
+you held me through all those bad times
+Am
+the friends that got locked up
+                      G
+and all those friends
+                  F                   C
+that never made it through the night
+C G Am F
+C
+seemed like we were the only two
+                  G
+that would ever make it through
+                    C
+this fucking life
+ 
+[Bridge]
+C G Am F C G F C G Am F C G C
+ 
+[Chorus]
+C
+Come on just take my hand
+G
+baby lets go
+Am
+we’ll run away with nothin’
+F
+but our love to show
+      C
+we’ll dance in the street
+     G
+with mud on our knees
+                    Am
+and show the world we’re
+                            G
+everything they wish to be
+                   F               C
+but nothing that they want to see
+ 
+C
+Come on just take my hand
+G
+baby lets go
+Am
+we’ll run away with nothin’
+F
+but our love to show
+      C
+we’ll dance in the street
+     G
+with mud on our knees
+                    Am
+and show the world we’re
+                           G
+everything they wish to be
+                   F               C
+but nothing that they want to see
+ 
+C
+Come on just take my hand
+G
+baby lets go
+Am
+we’ll run away with nothin’
+F
+but our love to show
+      C
+we’ll dance in the street
+     G
+with mud on our knees
+                    Am
+and show the world we’re
+                           G
+everything they wish to be
+                   F              C
+but nothing that they want to see
+ 
+[Outro]
+C G Am F C G F C G Am F C G C
+________________
+Flea Bitten Drifters
+[Intro]
+C F Am G C F Am G E F Am G C
+C F Am G C F G E F Am G C
+ 
+[Verse]
+C
+bug bitten, beautiful
+     F
+and down on our luck
+   Am
+the days they all grow shorter
+       G
+as the bottles pile up
+           C
+wrapped in scars and rags
+and bad tattoos
+      F
+not a tether left to cut
+           Am
+laughing and singing
+        G                C    (Palm Mute)
+all the way back down to hell
+        C
+Singin’ we can’t help you
+F
+help yourself
+          Am
+but we can promise
+life’s much better
+            G
+once you’ve tumbled off the shelf
+   C
+so burn that suit and tie
+              F
+tear down the walls in which you’re caged
+               Am             G        C
+have they ever truly made you happy anyway?
+ 
+[Instrumental]
+C E Am F C E F C E Am F
+ 
+[Verse]
+C
+Never bite your tongue
+              F
+just let that whiskey bite your throat
+          Am
+cause the words you scream
+                 G
+are so much more important than you know
+           C
+success is not about the money
+         F
+and it’s not your social class
+       Am               G
+it’s about finding your happiness
+   C  (Palm Mute)
+so get up off your ass
+    C  E  Am
+and go outside
+   F                            G
+I promise that you’ll never see more clear
+      C            E
+don’t be afraid to live
+            Am            F
+go find out who you truly are
+             Am                G
+cause no one needs to know you more
+            C
+than you my dear
+ 
+[Instrumental]
+C F Am G E F Am G C
+ 
+[Verse]
+              C
+You know I’ve made my bad decisions
+    F
+and I can live with that
+      Am
+cause even on the worst days
+       G
+life’s never all that bad
+            C              E
+to feel the starlight on a freight train
+         Am           F
+see the sunrise on the road
+           Am
+so goddamn beautiful
+       G              C
+and it never will get old
+             C C
+Unlike these darkrooms
+     E E               Am
+with cracked walls and carpets
+     F                   G
+so stagnant, alone, grey and cold
+          C        E
+and every time I come back
+         Am            F
+one less tree one more road
+        Am            G       C
+I don’t think this is home anymore
+ 
+[Instrumental]
+Em F (x3)
+Am G C
+ 
+[Verse]
+C                              F
+So tear down and clear out and build up
+                Am                 G
+why can’t these people just be satisfied?
+           C              E
+cause they need another strip mall
+          Am          F
+and they need another lane
+        Am             G               C
+on that road that over beauty has been paved
+     C               F
+And I can't help but think about
+        Am                         G
+do they understand what they've destroyed?
+        C          E
+another farm road replaced
+       Am       F
+with a toll way today
+           Am           G       C
+this don't feel like my home anymore
+ 
+[Shift to 3/4 Time Signature]
+ 
+[Verse]
+         C
+So as of late the only words
+       F
+that I sing are of
+        Am
+gettin' back to you
+          G
+and outta here
+                C          E
+cause I've been down on my health
+    Am         F
+and down on my luck
+    Am          G           C
+and you make me feel better dear.
+ 
+[Outro]
+C F Am Dm
+Am F Am Dm C
